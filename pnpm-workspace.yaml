@@ -1,0 +1,20 @@
+allowBuilds:
+  esbuild: true
+  keytar: false
+  sharp: true
+  workerd: true
+
+# Qwik City 1.20 uses the Schema alias removed in Zod 4.
+patchedDependencies:
+  "devcert@1.2.3": patches/devcert-rimraf.patch
+  "@builder.io/qwik-city@1.20.5": patches/qwik-city-zod4.patch
+
+overrides:
+  "@builder.io/qwik-city>zod": 4.6.6
+  "vite-imagetools>sharp": 0.35.5
+  "css-what@6": 8.1.0
+  "@azure/static-web-apps-cli>adm-zip": 0.6.1
+  "devcert>tmp": 0.2.7
+  "devcert>rimraf": 6.1.5
+  "devcert>glob": 14.0.6
+  "rimraf>glob": 14.0.6
