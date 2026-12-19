@@ -1,0 +1,12 @@
+--- a/dist/index.js
++++ b/dist/index.js
+@@ -7,3 +7,3 @@
+ const command_exists_1 = require("command-exists");
+-const rimraf_1 = tslib_1.__importDefault(require("rimraf"));
++const rimraf_1 = require("rimraf");
+ const constants_1 = require("./constants");
+@@ -98,3 +98,3 @@
+     const domainPath = constants_1.getStableDomainPath(domains);
+-    return rimraf_1.default.sync(constants_1.pathForDomain(domainPath));
++    return rimraf_1.sync(constants_1.pathForDomain(domainPath));
+ }
