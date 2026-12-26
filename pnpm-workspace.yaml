@@ -10,11 +10,11 @@ patchedDependencies:
   "@builder.io/qwik-city@1.20.5": patches/qwik-city-zod4.patch
 
 overrides:
-  "@builder.io/qwik-city>zod": 4.6.6
-  "vite-imagetools>sharp": 0.35.5
+  "@builder.io/qwik-city>zod": 4.6.7
+  "vite-imagetools>sharp": 0.35.6
   "css-what@6": 8.1.0
   "@azure/static-web-apps-cli>adm-zip": 0.6.1
   "devcert>tmp": 0.2.7
-  "devcert>rimraf": 6.1.5
-  "devcert>glob": 14.0.6
-  "rimraf>glob": 14.0.6
+  "devcert>rimraf": 6.1.6
+  "devcert>glob": 14.0.9
+  "rimraf>glob": 14.0.9
