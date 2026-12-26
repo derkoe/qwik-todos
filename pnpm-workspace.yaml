@@ -16,5 +16,5 @@ overrides:
   "@azure/static-web-apps-cli>adm-zip": 0.6.1
   "devcert>tmp": 0.2.7
   "devcert>rimraf": 6.1.5
-  "devcert>glob": 14.0.6
+  "devcert>glob": 15.0.15
   "rimraf>glob": 14.0.6
